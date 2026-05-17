@@ -1,0 +1,2 @@
+# Sentiment-analysis-of-YT-comments-using-ML-algorithms
+In this project, I present a web appln developed using the Flask framework, designed to classify YT comments for a specific video URL into multiple categories using ml. The appln aims to provide content creators, marketers, and researchers with a powerful tool for analyzing viewer feedback, understanding audience sentiment, and identifying trends.
